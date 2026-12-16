@@ -26,7 +26,7 @@ EOT
         contains(["RSA1_5", "RSA-OAEP", "RSA-OAEP-256"], v.algorithm)
       )
     ])
-    error_message = "must be one of: RSA1_5, RSA-OAEP, RSA-OAEP-256"
+    error_message = "must be one of: \"RSA1_5\", \"RSA-OAEP\", \"RSA-OAEP-256\""
   }
   # Note: 2 additional provider-side validators are enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
